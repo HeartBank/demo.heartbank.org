@@ -1,5 +1,7 @@
 # demo.heartbank.org
 
+> ⚠️ **2026-11-11: these drawings are a dated record, not a source.** Once a surface is live, the live site is the record of what exists; no live site is generated from these files or checked against them any more (founder: *"deprecate all source drawings everywhere; keeping the demo in sync is unrealistic"*; `/build` Default 18). A redesign starts from the live code.
+
 Review site for the `heartbank.org` landing: static artboards (English and Khmer, light plus one dark pass) and the page's motion explainer.
 
 - These are **drawings. They charge nobody** and nothing here is live.
