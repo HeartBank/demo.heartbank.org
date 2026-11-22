@@ -1,0 +1,532 @@
+{
+ "version": 1,
+ "surface": "heartbank.org",
+ "title": "heartbank.org",
+ "about": "The bilingual landing page for HeartBank® Treasury, the family app at thank.heartbank.org.",
+ "about_km": "ទំព័រដើមពីរភាសាសម្រាប់ HeartBank® Treasury ដែលជាកម្មវិធីគ្រួសារនៅ thank.heartbank.org។",
+ "accent": "#9a6f0b",
+ "made": "2026-11-22",
+ "commit": "7e3c67f",
+ "groups": [
+  {
+   "name": "The front page",
+   "name_km": "ទំព័រដើម",
+   "entries": [
+    {
+     "key": "home:head.title",
+     "en": "HeartBank® Treasury: say thank you with money, keep the thanks",
+     "km": "HeartBank® Treasury៖ និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ",
+     "note": "the browser tab's title",
+     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក"
+    },
+    {
+     "key": "home:head.meta4:content",
+     "en": "HeartBank® Treasury keeps a record of the thank-yous in your family, on top of the accounts you already use.",
+     "km": "HeartBank® Treasury រក្សាកំណត់ត្រានៃការអរគុណក្នុងគ្រួសាររបស់អ្នក នៅលើគណនីដែលអ្នកប្រើរួចហើយ។",
+     "note": "the page's description in search results and link previews (not on the page)",
+     "note_km": "ការពិពណ៌នាទំព័រ ក្នុងលទ្ធផលស្វែងរក និងពេលចែករំលែកតំណ (មិនបង្ហាញលើទំព័រ)"
+    },
+    {
+     "key": "home:head.meta14:content",
+     "en": "HeartBank Treasury: say thank you with money, keep the thanks.",
+     "km": "HeartBank Treasury៖ និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ។",
+     "note": "the page's description in search results and link previews (not on the page)",
+     "note_km": "ការពិពណ៌នាទំព័រ ក្នុងលទ្ធផលស្វែងរក និងពេលចែករំលែកតំណ (មិនបង្ហាញលើទំព័រ)"
+    },
+    {
+     "key": "home:body.a",
+     "en": "Skip to the page",
+     "km": "រំលងទៅមាតិកា",
+     "note": "a link",
+     "note_km": "តំណ"
+    },
+    {
+     "key": "home:body.header.div.nav:aria-label",
+     "en": "Language",
+     "km": "ភាសា",
+     "note": "read aloud by a screen reader (not shown), the menu",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ) · ម៉ឺនុយ"
+    },
+    {
+     "key": "home:body.header.div.button:aria-label",
+     "en": "Share this page",
+     "km": "ចែករំលែកទំព័រនេះ",
+     "note": "read aloud by a screen reader (not shown), the header",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ) · ក្បាលទំព័រ"
+    },
+    {
+     "key": "home:body.header.div.button.span",
+     "en": "Share",
+     "km": "ចែករំលែក",
+     "note": "the header",
+     "note_km": "ក្បាលទំព័រ"
+    }
+   ]
+  },
+  {
+   "name": "The front page · Say thank you with money. Keep the thanks.",
+   "name_km": "ទំព័រដើម · និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ",
+   "entries": [
+    {
+     "key": "home:body.main.section1.div1.h1",
+     "en": "Say thank you with money. Keep the thanks.",
+     "km": "និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section1.div1.p2.a",
+     "en": "Open B-Treasury App",
+     "km": "បើកកម្មវិធី B-Treasury",
+     "note": "a button, under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ប៊ូតុង · ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div1.p3",
+     "en": "You will land at thank.heartbank.org",
+     "km": "អ្នកនឹងទៅដល់ thank.heartbank.org",
+     "note": "under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div1.a",
+     "en": "Open B-Treasury App →",
+     "km": "បើកកម្មវិធី B-Treasury →",
+     "note": "a link, under “Say thank you with money. Keep the thanks.”",
+     "note_km": "តំណ · ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div1.div.button:data-l-play",
+     "en": "Play",
+     "km": "លេង",
+     "note": "the explainer's button, under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ប៊ូតុងនៃវីដេអូពន្យល់ · ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div1.div.button:data-l-pause",
+     "en": "Pause",
+     "km": "ផ្អាក",
+     "note": "the explainer's button, under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ប៊ូតុងនៃវីដេអូពន្យល់ · ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div1.div.button:data-l-replay",
+     "en": "Play again",
+     "km": "លេងម្តងទៀត",
+     "note": "the explainer's button, under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ប៊ូតុងនៃវីដេអូពន្យល់ · ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div2.div1.svg:aria-label",
+     "en": "A parent, a child, a grandparent and a fourth person: a coin and a heart pass between them while a shared card records the thanks.",
+     "km": "ឪពុកម្តាយ កុមារ ជីដូនជីតា និងមនុស្សទីបួន៖ កាក់ និងបេះដូងឆ្លងកាត់ពួកគេ ហើយប័ណ្ណរួមកត់ត្រាការអរគុណ។",
+     "note": "read aloud by a screen reader (not shown), under “Say thank you with money. Keep the thanks.”",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ) · ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div2.div2.span1",
+     "en": "A parent thanks a child for tidying up, with a small coin and a thank-you.",
+     "km": "ឪពុកម្តាយអរគុណកូនដែលរៀបចំសម្អាត ដោយកាក់តូចមួយ និងពាក្យអរគុណ។",
+     "note": "under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div2.div2.span2",
+     "en": "The thanks is written in a shared record.",
+     "km": "ការអរគុណត្រូវបានសរសេរក្នុងកំណត់ត្រារួម។",
+     "note": "under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div2.div2.span3",
+     "en": "The child keeps half and passes half on to a grandparent.",
+     "km": "កុមារទុកពាក់កណ្តាល ហើយឲ្យពាក់កណ្តាលទៀតបន្តទៅជីដូនជីតា។",
+     "note": "under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.div2.div2.span4",
+     "en": "The thanks moves on to someone new. Thanks keep moving.",
+     "km": "ការអរគុណបន្តទៅមនុស្សថ្មី។ ការអរគុណបន្តធ្វើដំណើរ។",
+     "note": "under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    },
+    {
+     "key": "home:body.main.section1.div2.figure.p",
+     "en": "Heart: the thank-you. Coin: the money. Card: the shared record. The coin goes straight between people. Nothing in the middle holds it.",
+     "km": "បេះដូង៖ ពាក្យអរគុណ។ កាក់៖ ប្រាក់។ ប័ណ្ណ៖ កំណត់ត្រារួម។ កាក់ទៅដោយផ្ទាល់រវាងមនុស្ស គ្មានអ្វីនៅចន្លោះកាន់វាឡើយ។ មនុស្សជារូបគំនូរ មិនមែនមនុស្សពិតទេ។",
+     "note": "under “Say thank you with money. Keep the thanks.”",
+     "note_km": "ក្រោម «និយាយអរគុណដោយប្រាក់ ហើយរក្សាទុកការអរគុណ»"
+    }
+   ]
+  },
+  {
+   "name": "The front page · How a thank-you travels",
+   "name_km": "ទំព័រដើម · របៀបដែលការអរគុណធ្វើដំណើរ",
+   "entries": [
+    {
+     "key": "home:body.main.section2.h2",
+     "en": "How a thank-you travels",
+     "km": "របៀបដែលការអរគុណធ្វើដំណើរ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section2.ol.li1.span",
+     "en": "Someone gives",
+     "km": "ម្នាក់ឲ្យ",
+     "note": "under “How a thank-you travels”",
+     "note_km": "ក្រោម «របៀបដែលការអរគុណធ្វើដំណើរ»"
+    },
+    {
+     "key": "home:body.main.section2.ol.li2.span",
+     "en": "The thanks is written down",
+     "km": "ការអរគុណត្រូវបានកត់ទុក",
+     "note": "under “How a thank-you travels”",
+     "note_km": "ក្រោម «របៀបដែលការអរគុណធ្វើដំណើរ»"
+    },
+    {
+     "key": "home:body.main.section2.ol.li3.span",
+     "en": "It can be passed on",
+     "km": "អាចឲ្យបន្តបាន",
+     "note": "under “How a thank-you travels”",
+     "note_km": "ក្រោម «របៀបដែលការអរគុណធ្វើដំណើរ»"
+    }
+   ]
+  },
+  {
+   "name": "The front page · Why start a Family Kitty℠",
+   "name_km": "ទំព័រដើម · ហេតុអ្វីបានជាចាប់ផ្តើម Family Kitty℠",
+   "entries": [
+    {
+     "key": "home:body.main.section3.h2",
+     "en": "Why start a Family Kitty℠",
+     "km": "ហេតុអ្វីបានជាចាប់ផ្តើម Family Kitty℠",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section3.div.div1.h3",
+     "en": "Everyday help gets noticed",
+     "km": "ជំនួយប្រចាំថ្ងៃត្រូវបានកត់សម្គាល់",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section3.div.div1.p",
+     "en": "A thank-you for the cooking, the caring and the tidying-up can come with a small amount of real money.",
+     "km": "ការអរគុណសម្រាប់ការចម្អិនអាហារ ការថែទាំ និងការរៀបចំសម្អាត អាចភ្ជាប់ជាមួយប្រាក់ពិតបន្តិចបន្តួច។",
+     "note": "under “Everyday help gets noticed”",
+     "note_km": "ក្រោម «ជំនួយប្រចាំថ្ងៃត្រូវបានកត់សម្គាល់»"
+    },
+    {
+     "key": "home:body.main.section3.div.div2.h3",
+     "en": "One shared place",
+     "km": "កន្លែងរួមមួយ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section3.div.div2.p",
+     "en": "The whole family can see thanks going in and coming out.",
+     "km": "ក្រុមគ្រួសារទាំងមូលអាចមើលឃើញការអរគុណចូល និងចេញ។",
+     "note": "under “One shared place”",
+     "note_km": "ក្រោម «កន្លែងរួមមួយ»"
+    },
+    {
+     "key": "home:body.main.section3.div.div3.h3",
+     "en": "Children learn to pass it on",
+     "km": "កុមាររៀនឲ្យបន្ត",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section3.div.div3.p",
+     "en": "When a child is thanked, half is theirs to keep and half is set aside to give forward.",
+     "km": "ពេលកុមារម្នាក់ត្រូវបានអរគុណ ពាក់កណ្តាលជារបស់កុមារ ហើយពាក់កណ្តាលទៀតត្រូវទុកសម្រាប់ឲ្យបន្ត។",
+     "note": "under “Children learn to pass it on”",
+     "note_km": "ក្រោម «កុមាររៀនឲ្យបន្ត»"
+    },
+    {
+     "key": "home:body.main.section3.div.div4.h3",
+     "en": "You stay in charge",
+     "km": "អ្នកជាអ្នកគ្រប់គ្រង",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section3.div.div4.p",
+     "en": "A parent or guardian opens it, invites the family and decides who joins.",
+     "km": "ឪពុកម្តាយ ឬអាណាព្យាបាលបើកវា អញ្ជើញគ្រួសារ និងសម្រេចថាអ្នកណាចូលរួម។",
+     "note": "under “You stay in charge”",
+     "note_km": "ក្រោម «អ្នកជាអ្នកគ្រប់គ្រង»"
+    }
+   ]
+  },
+  {
+   "name": "The front page · What it does",
+   "name_km": "ទំព័រដើម · វាធ្វើអ្វីខ្លះ",
+   "entries": [
+    {
+     "key": "home:body.main.section4.h2",
+     "en": "What it does",
+     "km": "វាធ្វើអ្វីខ្លះ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.ul.li1",
+     "en": "Every thank-you is written down where your family can see it.",
+     "km": "រាល់ការអរគុណត្រូវបានកត់ទុកនៅកន្លែងដែលគ្រួសារអ្នកអាចមើលឃើញ។",
+     "note": "under “What it does”",
+     "note_km": "ក្រោម «វាធ្វើអ្វីខ្លះ»"
+    },
+    {
+     "key": "home:body.main.section4.ul.li2",
+     "en": "Money moves between your own accounts. HeartBank never holds it.",
+     "km": "ប្រាក់ផ្លាស់ទីរវាងគណនីផ្ទាល់ខ្លួនរបស់អ្នក។ HeartBank មិនកាន់កាប់ប្រាក់ឡើយ។",
+     "note": "under “What it does”",
+     "note_km": "ក្រោម «វាធ្វើអ្វីខ្លះ»"
+    },
+    {
+     "key": "home:body.main.section4.ul.li3",
+     "en": "Thanks can be passed on: what you receive, you can give forward.",
+     "km": "ការអរគុណអាចឲ្យបន្តបាន៖ អ្វីដែលអ្នកទទួលបាន អ្នកអាចឲ្យបន្តទៀត។",
+     "note": "under “What it does”",
+     "note_km": "ក្រោម «វាធ្វើអ្វីខ្លះ»"
+    }
+   ]
+  },
+  {
+   "name": "The front page · Three things in the app",
+   "name_km": "ទំព័រដើម · បីយ៉ាងក្នុងកម្មវិធី",
+   "entries": [
+    {
+     "key": "home:body.main.section5.h2",
+     "en": "Three things in the app",
+     "km": "បីយ៉ាងក្នុងកម្មវិធី",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section5.div.div1.p",
+     "en": "One shared place for a family's thank-yous and gifts.",
+     "km": "កន្លែងរួមមួយសម្រាប់ការអរគុណ និងអំណោយរបស់គ្រួសារ។",
+     "note": "under “Family Kitty℠”",
+     "note_km": "ក្រោម «Family Kitty℠»"
+    },
+    {
+     "key": "home:body.main.section5.div.div2.p",
+     "en": "Your own place to give and to receive.",
+     "km": "កន្លែងផ្ទាល់ខ្លួនរបស់អ្នកសម្រាប់ឲ្យ និងទទួល។",
+     "note": "under “Personal Account℠”",
+     "note_km": "ក្រោម «Personal Account℠»"
+    },
+    {
+     "key": "home:body.main.section5.div.div3.p",
+     "en": "Where a child learns to pass thanks on. Yours to give, never yours to keep.",
+     "km": "កន្លែងដែលកុមាររៀនឲ្យការអរគុណបន្ត។ ជារបស់អ្នកសម្រាប់ឲ្យ មិនមែនសម្រាប់រក្សាទុកទេ។",
+     "note": "under “Re-Thank Foundation℠”",
+     "note_km": "ក្រោម «Re-Thank Foundation℠»"
+    }
+   ]
+  },
+  {
+   "name": "The front page · What it is, and what it is not",
+   "name_km": "ទំព័រដើម · វាជាអ្វី និងមិនមែនជាអ្វី",
+   "entries": [
+    {
+     "key": "home:body.main.section6.h2",
+     "en": "What it is, and what it is not",
+     "km": "វាជាអ្វី និងមិនមែនជាអ្វី",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section6.p1",
+     "en": "HeartBank keeps the record. Your own bank accounts and the KHQR code move the money. This page takes no payments.",
+     "km": "HeartBank រក្សាកំណត់ត្រា។ គណនីធនាគាររបស់អ្នក និងកូដ KHQR ជាអ្នកផ្លាស់ទីប្រាក់។ ទំព័រនេះមិនទទួលការបង់ប្រាក់ទេ។",
+     "note": "under “What it is, and what it is not”",
+     "note_km": "ក្រោម «វាជាអ្វី និងមិនមែនជាអ្វី»"
+    },
+    {
+     "key": "home:body.main.section6.p2.a",
+     "en": "Read the essay: The Gift of Gratitude",
+     "km": "អានឯកសារស្រាវជ្រាវ",
+     "note": "a link, under “What it is, and what it is not”",
+     "note_km": "តំណ · ក្រោម «វាជាអ្វី និងមិនមែនជាអ្វី»"
+    }
+   ]
+  },
+  {
+   "name": "The front page · Elsewhere",
+   "name_km": "ទំព័រដើម · ផ្សេងទៀត",
+   "entries": [
+    {
+     "key": "home:body.main.section7.h2",
+     "en": "Elsewhere",
+     "km": "ផ្សេងទៀត",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section7.div.a1.h3",
+     "en": "Time",
+     "km": "ពេលវេលា",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section7.div.a1.p1",
+     "en": "Chronicle, for the hours we give each other",
+     "km": "Chronicle សម្រាប់ម៉ោងដែលយើងឲ្យគ្នាទៅវិញទៅមក",
+     "note": "under “Time”",
+     "note_km": "ក្រោម «ពេលវេលា»"
+    },
+    {
+     "key": "home:body.main.section7.div.a2.h3",
+     "en": "Papers",
+     "km": "ឯកសារ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section7.div.a2.p1",
+     "en": "The institution's published positions",
+     "km": "ជំហរដែលស្ថាប័នបានផ្សាយ",
+     "note": "under “Papers”",
+     "note_km": "ក្រោម «ឯកសារ»"
+    },
+    {
+     "key": "home:body.main.section7.div.a3.h3",
+     "en": "Shops",
+     "km": "ហាង",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section7.div.a3.p1",
+     "en": "Local shops that take thanks",
+     "km": "ហាងក្នុងតំបន់ដែលទទួលការអរគុណ",
+     "note": "under “Shops”",
+     "note_km": "ក្រោម «ហាង»"
+    },
+    {
+     "key": "home:body.footer.div.p1",
+     "en": "Thon Ly is the Founder",
+     "km": "Thon Ly ជាស្ថាបនិក",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.div.p2",
+     "en": "Miss Aquarius℠ is the CEO",
+     "km": "Miss Aquarius℠ ជាប្រធានប្រតិបត្តិ",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.div.div:aria-label",
+     "en": "Colour theme",
+     "km": "ផ្ទៃពណ៌",
+     "note": "read aloud by a screen reader (not shown), the footer",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ) · បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.div.div.button1",
+     "en": "Auto",
+     "km": "ស្វ័យប្រវត្តិ",
+     "note": "a button, the footer",
+     "note_km": "ប៊ូតុង · បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.div.div.button2",
+     "en": "Light",
+     "km": "ភ្លឺ",
+     "note": "a button, the footer",
+     "note_km": "ប៊ូតុង · បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.div.div.button3",
+     "en": "Dark",
+     "km": "ងងឹត",
+     "note": "a button, the footer",
+     "note_km": "ប៊ូតុង · បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.p1",
+     "en": "HeartBank® is a data bank of gratitude. It is not a chartered bank or financial institution; it does not provide banking services, hold deposits, or extend credit. This page takes no payments. In the app, money moves by KHQR straight between people's own bank accounts, and HeartBank never holds it. HeartBank's role is to keep the record of thanks; financial services are not provided by HeartBank.",
+     "km": "HeartBank® ជាឃ្លាំងទិន្នន័យនៃការដឹងគុណ។ វាមិនមែនជាធនាគារមានអាជ្ញាប័ណ្ណ ឬស្ថាប័នហិរញ្ញវត្ថុទេ ហើយមិនផ្តល់សេវាធនាគារ មិនទទួលរក្សាប្រាក់បញ្ញើ ឬផ្តល់ឥណទានឡើយ។ ទំព័រនេះមិនទទួលការបង់ប្រាក់ទេ។ ក្នុងកម្មវិធី ប្រាក់ផ្លាស់ទីតាម KHQR ដោយផ្ទាល់រវាងគណនីធនាគាររបស់មនុស្សម្នាក់ៗ ហើយ HeartBank មិនកាន់កាប់ប្រាក់ឡើយ។ តួនាទីរបស់ HeartBank គឺរក្សាកំណត់ត្រានៃការអរគុណ។",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.p2",
+     "en": "This site counts visits without cookies.",
+     "km": "គេហទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.footer.p3",
+     "en": "",
+     "km": "[ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ ]",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.div",
+     "en": "Link copied",
+     "km": "បានចម្លងតំណ"
+    }
+   ]
+  },
+  {
+   "name": "Looking for the app (/login/) · Looking for the app?",
+   "name_km": "កំពុងរកកម្មវិធី (/login/) · កំពុងរកកម្មវិធីមែនទេ?",
+   "entries": [
+    {
+     "key": "login:body.main.section2.h1",
+     "en": "Looking for the app?",
+     "km": "កំពុងរកកម្មវិធីមែនទេ?",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "login:body.main.section2.p1",
+     "en": "Sign in at thank.heartbank.org.",
+     "km": "ចូលនៅ thank.heartbank.org។",
+     "note": "under “Looking for the app?”",
+     "note_km": "ក្រោម «កំពុងរកកម្មវិធីមែនទេ?»"
+    }
+   ]
+  },
+  {
+   "name": "A page that is not here · That page is not here.",
+   "name_km": "ទំព័រដែលមិនមាន · មិនមានទំព័រនេះទេ។",
+   "entries": [
+    {
+     "key": "404:body.main.section2.h1",
+     "en": "That page is not here.",
+     "km": "មិនមានទំព័រនេះទេ។",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "404:body.main.section2.p1",
+     "en": "Try the front page, or open the app.",
+     "km": "សូមសាកល្បងទំព័រដើម ឬបើកកម្មវិធី។",
+     "note": "under “That page is not here.”",
+     "note_km": "ក្រោម «មិនមានទំព័រនេះទេ។»"
+    },
+    {
+     "key": "404:body.main.section2.p2.a1",
+     "en": "Go to the front page",
+     "km": "ទៅទំព័រដើម",
+     "note": "a link, under “That page is not here.”",
+     "note_km": "តំណ · ក្រោម «មិនមានទំព័រនេះទេ។»"
+    }
+   ]
+  }
+ ]
+}
