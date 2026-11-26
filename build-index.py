@@ -35,6 +35,10 @@ page = """<!doctype html>
 <meta property="og:image:alt" content="HeartBank Treasury on a dark ground with the B-Emblem standing in for the B.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#9a6f0b">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>[hidden]{display:none!important}
 :root{--bg:@L_BG@;--fg:@L_INK@;--dim:@L_INK_DIM@;--line:@L_LINE@;--acc:#9a6f0b}
 @media (prefers-color-scheme:dark){:root{--bg:@D_BG@;--fg:@D_INK@;--dim:@D_INK_DIM@;--line:@D_LINE@;--acc:#f0b429}}
@@ -47,16 +51,36 @@ p{color:var(--dim)}
 ul{list-style:none;margin:0;padding:0}
 li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-top:1px solid var(--line)}
 li a{color:var(--fg)} .m{color:var(--dim);font-size:.85rem;white-space:nowrap}
-small{display:block;margin-top:2rem;color:var(--dim)}</style>
+small{display:block;margin-top:2rem;color:var(--dim)}
+.top{display:flex;justify-content:flex-end;margin:-1.5rem 0 1rem}
+.share{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;background:none;color:var(--fg);font:inherit;font-size:.9rem;padding:.4rem .9rem;cursor:pointer}
+.share svg{width:18px;height:18px}
+#toast{position:fixed;left:50%%;bottom:24px;transform:translateX(-50%%);max-width:calc(100vw - 32px);overflow-wrap:anywhere;background:var(--fg);color:var(--bg);border-radius:999px;padding:.5rem 1rem;font-size:.9rem}</style>
 </head>
 <body>
 <main>
+<div class="top"><button type="button" class="share" id="share" aria-label="Share this page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Share</button></div>
 <h1>HeartBank&#174; Treasury: landing drawings</h1>
 <p>The screens for the new heartbank.org: English and Khmer, light and a dark pass, and the storyboard for its one motion explainer.</p>
 <a class="start" href="wall.html"><b>Start here</b><br>Every screen on one wall. Drag to pan, pinch to zoom, tap a screen to open it.</a>
 <ul>%s</ul>
 <small>These are drawings. They charge nobody, and nothing here is live. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.</small>
 </main>
+<div id="toast" role="status" aria-live="polite" hidden>Link copied</div>
+<script>
+// The share button (/build Default 7, roadmap A477): the system share sheet where there is one; else the link is copied and a
+// note says so; else the link itself is shown, to copy by hand. Never a dialog.
+document.getElementById("share").addEventListener("click", async () => {
+  const url = location.href.split(/[?#]/)[0];
+  const m = document.querySelector('meta[name="description"]') || document.querySelector('meta[property="og:description"]');
+  const t = document.getElementById("toast");
+  const say = (s, ms) => { t.textContent = s; t.hidden = false; setTimeout(() => { t.hidden = true; }, ms); };
+  try { if (navigator.share) { await navigator.share({ title: document.title, text: m ? m.content : "", url }); return; } }
+  catch (e) { if (e && e.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); say("Link copied", 2200); }
+  catch { say(url, 8000); }
+});
+</script>
 </body>
 </html>
 """ % rows
