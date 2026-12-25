@@ -10,3 +10,7 @@ Review site for the `heartbank.org` landing: static artboards (English and Khmer
 - Public repo: it holds drawings only. The spec and plan live in a private repo.
 - Source of truth is this repo; the index and wall are generated from `canvas.json` (same scripts as `demo.heartbank.ceo`).
 - Where a drawing and the memory files disagree, memory is canonical.
+
+## The front page and the wall (2026-12-25)
+
+They come from the template every demo site shares: `kit/` is a copy of `brand.333.eco/demo/`, never edited here. This site's own words, colors and groups are in `demo.json`. After any change: `node kit/shots.mjs`, then `python3 kit/check.py`. The drawings themselves are not touched by it: they are dated records.

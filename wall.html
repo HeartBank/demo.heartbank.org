@@ -1,160 +1,22 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="googlebot" content="noindex,nofollow">
-<meta name="bingbot" content="noindex,nofollow">
-<meta name="slurp" content="noindex,nofollow">
-<meta name="yandex" content="noindex,nofollow">
-<title>heartbank.org landing — the wall</title>
-<meta name="theme-color" content="#15803d">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<style>
-  :root{
-    --bg:#fcfbfe; --surface:#f4f1fb; --surface-2:#ebe7f5;
-    --line:rgba(20,16,30,0.12); --line-strong:rgba(20,16,30,0.28);
-    --ink:#16141c; --ink-dim:#5b5766; --ink-faint:#8b8796;
-    --accent:#15803d; --accent-soft:#106430; --accent-ink:#fff;
-    --accent-wash:rgba(16,100,48,.10); --accent-edge:rgba(16,100,48,.25);
-    --font-display:"Newsreader",Georgia,serif;
-    --font-text:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
-    --font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-  }
-  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-    --bg:#0a0a0f; --surface:#17171d; --surface-2:#1f1f27;
-    --line:rgba(255,255,255,0.08); --line-strong:rgba(255,255,255,0.18);
-    --ink:#f5f5f7; --ink-dim:#9b9ba5; --ink-faint:#6b6b76;
-    --accent:#3fa564; --accent-soft:#96c6a8; --accent-ink:#08130c;
-    --accent-wash:rgba(63,165,100,.14); --accent-edge:rgba(63,165,100,.32);
-  }}
-  *{box-sizing:border-box}
-  [hidden]{display:none!important}
-  html,body{margin:0;height:100%;overflow:hidden;background:var(--surface-2);
-       color:var(--ink);font-family:var(--font-text)}
-  header{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;gap:14px;
-       flex-wrap:wrap;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
-  .home{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:inherit;text-decoration:none}
-  .tabs{display:flex;gap:6px;flex-wrap:wrap}
-  .tab{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;
-       border:1px solid var(--line-strong);background:transparent;color:var(--ink-dim);
-       border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
-  .tab[aria-pressed="true"]{background:var(--accent-wash);border-color:var(--accent-edge);color:var(--accent-soft)}
-  .tab .n{opacity:.55;margin-left:3px}
-  .zoom{margin-left:auto;display:flex;gap:6px;align-items:center}
-  .zoom button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line-strong);
-       background:transparent;color:var(--ink);font-size:1rem;cursor:pointer}
-  .zoom .fit{width:auto;padding:0 13px;font-family:var(--font-mono);font-size:.72rem}
-  #stage{position:fixed;inset:0;top:0;overflow:hidden;cursor:grab;touch-action:none}
-  #stage.drag{cursor:grabbing}
-  #world{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
-  /* NO overflow:hidden here — it clips the caption, which sits above the frame.
-     The iframe does its own corner clipping instead. */
-  .frame{position:absolute;display:block;text-decoration:none;color:inherit;
-       background:var(--bg);border:1px solid var(--line);border-radius:10px;
-       box-shadow:0 8px 28px rgba(20,16,30,.10)}
-  /* A caption wraps to its own frame's width and grows UPWARD from the frame's top,
-     so a long title can never run across the next screen's caption. */
-  .frame .cap{position:absolute;left:0;right:0;bottom:100%;margin-bottom:8px;font-family:var(--font-mono);font-size:12px;
-       letter-spacing:.03em;color:var(--ink-dim);
-       line-height:1.4;white-space:normal;overflow-wrap:anywhere}
-  .frame iframe{border:0;display:block;pointer-events:none;background:var(--bg);border-radius:9px}
-  .note{position:absolute;background:#fdf3c7;color:#3b3320;border-radius:8px;padding:12px 14px;
-       font-size:13px;line-height:1.5;box-shadow:0 6px 18px rgba(20,16,30,.14);white-space:pre-wrap}
-  .hint{position:fixed;left:14px;bottom:12px;z-index:5;font-family:var(--font-mono);font-size:.66rem;
-       letter-spacing:.04em;text-transform:uppercase;color:var(--ink-faint);
-       background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
-</style>
-<script src="./analytics.js?v=07d8d631"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("hb-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta name="googlebot" content="noindex,nofollow"><meta name="bingbot" content="noindex,nofollow"><meta name="slurp" content="noindex,nofollow"><meta name="yandex" content="noindex,nofollow">
+<title>demo.heartbank.org: the wall</title>
+<meta name="theme-color" content="#fcfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#13100f" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="site.webmanifest"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Noto+Sans+Khmer:wght@400;600&amp;display=swap">
+<style>:root{--bg:#fcfbf9;--surface:#f6f3eb;--line:#dcdbda;--line-strong:#aeacae;--ink:#16141c;--ink-dim:#5b5766;--accent:#946b0b;--wall:#88620a;--on-wall:#fff8ee;--c1:#7b5909;--t1:#fff8ee;--c2:#ffd97a;--t2:#33210a;--c3:#f0e9da;--t3:#594006;--c4:#0c3f47;--t4:#e6f6f7;color-scheme:light;--bl-l:inline;--bl-d:none;--day:1;--lamp:0}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#13100f;--surface:#211e1d;--line:#2b2827;--line-strong:#4c4949;--ink:#f5f5f7;--ink-dim:#9b9ba5;--accent:#f0b429;--wall:#372511;--on-wall:#fff8ee;--c1:#44320a;--t1:#fff8ee;--c2:#44310b;--t2:#ffeec4;--c3:#3f3114;--t3:#fbe8bf;--c4:#08292f;--t4:#e6f6f7;color-scheme:dark;--bl-l:none;--bl-d:inline;--day:0;--lamp:1}}:root[data-theme=dark]{--bg:#13100f;--surface:#211e1d;--line:#2b2827;--line-strong:#4c4949;--ink:#f5f5f7;--ink-dim:#9b9ba5;--accent:#f0b429;--wall:#372511;--on-wall:#fff8ee;--c1:#44320a;--t1:#fff8ee;--c2:#44310b;--t2:#ffeec4;--c3:#3f3114;--t3:#fbe8bf;--c4:#08292f;--t4:#e6f6f7;color-scheme:dark;--bl-l:none;--bl-d:inline;--day:0;--lamp:1}</style><link rel="stylesheet" href="kit/wall.css?v=e50bea8b">
+<script src="analytics.js?v=07d8d631"></script>
 </head>
 <body>
-<header>
-  <a class="home" href="./">&#8592; heartbank.org landing</a>
-  <div class="tabs"><button class="tab" data-page="page-1">heartbank.org <span class="n">12</span></button></div>
-  <div class="zoom">
-    <button class="fit" id="fit">Fit</button>
-    <button id="out" aria-label="Zoom out">&#8722;</button>
-    <button id="in" aria-label="Zoom in">+</button>
-  </div>
-</header>
-<div id="stage"><div id="world"><div class="page" data-page="page-1" hidden><a class="frame" href="LandingEnDesktop.html?v=6be7d524" target="_blank" style="left:0px;top:0px;width:1440px;height:3352px"><span class="cap">1 · Landing, English, desktop</span><iframe data-src="LandingEnDesktop.html?v=6be7d524" width="1440" height="3352" loading="lazy" title="1 · Landing, English, desktop" scrolling="no"></iframe></a><a class="frame" href="LandingEnPhone.html?v=ba71ead0" target="_blank" style="left:1560px;top:0px;width:390px;height:6002px"><span class="cap">2 · Landing, English, phone</span><iframe data-src="LandingEnPhone.html?v=ba71ead0" width="390" height="6002" loading="lazy" title="2 · Landing, English, phone" scrolling="no"></iframe></a><a class="frame" href="LandingKmDesktop.html?v=3205dc69" target="_blank" style="left:2070px;top:0px;width:1440px;height:3296px"><span class="cap">3 · Landing, Khmer, desktop</span><iframe data-src="LandingKmDesktop.html?v=3205dc69" width="1440" height="3296" loading="lazy" title="3 · Landing, Khmer, desktop" scrolling="no"></iframe></a><a class="frame" href="LandingKmPhone.html?v=940340db" target="_blank" style="left:3630px;top:0px;width:390px;height:6009px"><span class="cap">4 · Landing, Khmer, phone</span><iframe data-src="LandingKmPhone.html?v=940340db" width="390" height="6009" loading="lazy" title="4 · Landing, Khmer, phone" scrolling="no"></iframe></a><a class="frame" href="LandingEnDark.html?v=9dada7a8" target="_blank" style="left:4140px;top:0px;width:1440px;height:3352px"><span class="cap">5 · Dark pass, English, desktop</span><iframe data-src="LandingEnDark.html?v=9dada7a8" width="1440" height="3352" loading="lazy" title="5 · Dark pass, English, desktop" scrolling="no"></iframe></a><a class="frame" href="LandingKmDarkPhone.html?v=b06753ea" target="_blank" style="left:5700px;top:0px;width:390px;height:6009px"><span class="cap">6 · Dark pass, Khmer, phone</span><iframe data-src="LandingKmDarkPhone.html?v=b06753ea" width="390" height="6009" loading="lazy" title="6 · Dark pass, Khmer, phone" scrolling="no"></iframe></a><a class="frame" href="ExplainerStoryboard.html?v=6aac579e" target="_blank" style="left:6210px;top:0px;width:1440px;height:1088px"><span class="cap">7 · Explainer storyboard, English</span><iframe data-src="ExplainerStoryboard.html?v=6aac579e" width="1440" height="1088" loading="lazy" title="7 · Explainer storyboard, English" scrolling="no"></iframe></a><a class="frame" href="ExplainerStoryboardKm.html?v=0a5765d0" target="_blank" style="left:7770px;top:0px;width:1440px;height:996px"><span class="cap">8 · Explainer storyboard, Khmer</span><iframe data-src="ExplainerStoryboardKm.html?v=0a5765d0" width="1440" height="996" loading="lazy" title="8 · Explainer storyboard, Khmer" scrolling="no"></iframe></a><a class="frame" href="StatesEn.html?v=c3200e54" target="_blank" style="left:9330px;top:0px;width:390px;height:1286px"><span class="cap">9 · Login signpost, not found, link copied, English, phone</span><iframe data-src="StatesEn.html?v=c3200e54" width="390" height="1286" loading="lazy" title="9 · Login signpost, not found, link copied, English, phone" scrolling="no"></iframe></a><a class="frame" href="StatesKm.html?v=06a9e818" target="_blank" style="left:9840px;top:0px;width:390px;height:1220px"><span class="cap">10 · Login signpost, not found, link copied, Khmer, phone</span><iframe data-src="StatesKm.html?v=06a9e818" width="390" height="1220" loading="lazy" title="10 · Login signpost, not found, link copied, Khmer, phone" scrolling="no"></iframe></a><a class="frame" href="Explainer.html?v=9411993f" target="_blank" style="left:10350px;top:0px;width:1440px;height:772px"><span class="cap">11 · Motion explainer, English (plays once; ?t=SECONDS shows any frame)</span><iframe data-src="Explainer.html?v=9411993f" width="1440" height="772" loading="lazy" title="11 · Motion explainer, English (plays once; ?t=SECONDS shows any frame)" scrolling="no"></iframe></a><a class="frame" href="ExplainerKm.html?v=1f380c17" target="_blank" style="left:11910px;top:0px;width:1440px;height:773px"><span class="cap">12 · Motion explainer, Khmer (plays once; ?t=SECONDS shows any frame)</span><iframe data-src="ExplainerKm.html?v=1f380c17" width="1440" height="773" loading="lazy" title="12 · Motion explainer, Khmer (plays once; ?t=SECONDS shows any frame)" scrolling="no"></iframe></a></div></div></div>
-<p class="hint">Drag to pan &#183; scroll or pinch to zoom &#183; tap a screen to open it</p>
-<script>
-(function(){
-  var stage=document.getElementById('stage'), world=document.getElementById('world');
-  var tabs=[].slice.call(document.querySelectorAll('.tab'));
-  var s=1, tx=0, ty=0, active=null;
-  function apply(){ world.style.transform='translate('+tx+'px,'+ty+'px) scale('+s+')'; }
-  function head(){ return document.querySelector('header').offsetHeight; }
-  function boxOf(page){
-    var els=[].slice.call(page.children), b={x1:1e9,y1:1e9,x2:-1e9,y2:-1e9};
-    els.forEach(function(el){
-      var x=parseFloat(el.style.left)||0, y=parseFloat(el.style.top)||0;
-      var w=parseFloat(el.style.width)||240, h=parseFloat(el.style.height)||el.offsetHeight||120;
-      b.x1=Math.min(b.x1,x); var cap=el.querySelector('.cap'); b.y1=Math.min(b.y1,y-(cap?cap.offsetHeight+10:30)); b.x2=Math.max(b.x2,x+w); b.y2=Math.max(b.y2,y+h);
-    });
-    return b;
-  }
-  function fit(){
-    if(!active) return;
-    var b=boxOf(active), pad=48, top=head();
-    var vw=window.innerWidth-pad*2, vh=window.innerHeight-top-pad*2;
-    s=Math.min(vw/Math.max(1,b.x2-b.x1), vh/Math.max(1,b.y2-b.y1), 1);
-    tx=pad-b.x1*s + Math.max(0,(vw-(b.x2-b.x1)*s))/2;
-    ty=top+pad-b.y1*s;
-    apply();
-  }
-  function show(id){
-    [].slice.call(document.querySelectorAll('.page')).forEach(function(p){
-      var on=p.getAttribute('data-page')===id; p.hidden=!on; if(on) active=p;
-    });
-    tabs.forEach(function(t){ t.setAttribute('aria-pressed', String(t.getAttribute('data-page')===id)); });
-    // load this page's frames once it is shown
-    [].slice.call(active.querySelectorAll('iframe[data-src]')).forEach(function(f){
-      f.src=f.getAttribute('data-src'); f.removeAttribute('data-src');
-    });
-    fit();
-  }
-  tabs.forEach(function(t){ t.addEventListener('click', function(){ show(t.getAttribute('data-page')); }); });
-  document.getElementById('fit').addEventListener('click', fit);
-  function zoomAt(f, cx, cy){
-    var ns=Math.min(3, Math.max(0.06, s*f));
-    tx=cx-(cx-tx)*(ns/s); ty=cy-(cy-ty)*(ns/s); s=ns; apply();
-  }
-  document.getElementById('in').addEventListener('click', function(){ zoomAt(1.25, innerWidth/2, innerHeight/2); });
-  document.getElementById('out').addEventListener('click', function(){ zoomAt(0.8, innerWidth/2, innerHeight/2); });
-  stage.addEventListener('wheel', function(e){
-    e.preventDefault();
-    if(e.ctrlKey||e.metaKey) zoomAt(Math.pow(0.995,e.deltaY), e.clientX, e.clientY);
-    else { tx-=e.deltaX; ty-=e.deltaY; apply(); }
-  }, {passive:false});
-  var pts={}, last=null, moved=false;
-  stage.addEventListener('pointerdown', function(e){
-    pts[e.pointerId]={x:e.clientX,y:e.clientY}; moved=false;
-    stage.setPointerCapture(e.pointerId); stage.classList.add('drag');
-  });
-  stage.addEventListener('pointermove', function(e){
-    if(!pts[e.pointerId]) return;
-    var ids=Object.keys(pts);
-    var prev=pts[e.pointerId]; pts[e.pointerId]={x:e.clientX,y:e.clientY};
-    if(ids.length===1){
-      tx+=e.clientX-prev.x; ty+=e.clientY-prev.y;
-      if(Math.abs(e.clientX-prev.x)+Math.abs(e.clientY-prev.y)>2) moved=true;
-      apply();
-    } else if(ids.length===2){
-      var a=pts[ids[0]], b=pts[ids[1]];
-      var dist=Math.hypot(a.x-b.x,a.y-b.y);
-      if(last) zoomAt(dist/last, (a.x+b.x)/2, (a.y+b.y)/2);
-      last=dist; moved=true;
-    }
-  });
-  function up(e){ delete pts[e.pointerId]; if(!Object.keys(pts).length){ last=null; stage.classList.remove('drag'); } }
-  stage.addEventListener('pointerup', up); stage.addEventListener('pointercancel', up);
-  // a pan must not count as a tap on a frame
-  stage.addEventListener('click', function(e){ if(moved){ e.preventDefault(); e.stopPropagation(); } }, true);
-  window.addEventListener('resize', fit);
-  show(tabs[0].getAttribute('data-page'));
-})();
-</script>
+<header><a class="brand" id="home" href="./"><span class="word"><span aria-hidden="true">Heart<svg viewBox="0 0 24 24"><path fill="currentColor" d="M3.9743 20.0257L3.8824 18.0670C3.5430 11.1232 3.3167 6.5411 5.9896 3.8683C8.1675 1.6904 11.5899 1.6904 13.7678 3.8683C14.9981 5.0986 15.6062 6.8523 15.4719 8.5281C17.1477 8.3938 18.9014 9.0019 20.1317 10.2322C22.3096 12.4101 22.3096 15.8325 20.1317 18.0104C17.4589 20.6833 12.8768 20.4570 5.9260 20.1247L3.9743 20.0257Z"/></svg>ank<sup>®</sup></span><span style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">HeartBank®</span></span></a><nav id="tabs"></nav><div class="seg" id="lang"><button type="button" data-l="en" lang="en">EN</button><button type="button" data-l="km" lang="km">ខ្មែរ</button></div></header>
+<main id="stage"><div id="world"></div></main>
+<div class="zoom"><button type="button" id="out">&#8722;</button><button type="button" id="fit"></button><button type="button" id="in">+</button></div>
+<p class="hint" id="hint"></p>
+<script type="application/json" id="data">{"g":[{"id":"page-1","name":{"en":"The front page","km":"ទំព័រមុខ"},"p":["page-1"],"n":6,"s":[],"b":[["LandingEnDesktop.html?v=6be7d524","1 · Landing, English, desktop",0,0,1440,3352],["LandingEnPhone.html?v=ba71ead0","2 · Landing, English, phone",1560,0,390,6002],["LandingKmDesktop.html?v=3205dc69","3 · Landing, Khmer, desktop",2070,0,1440,3296],["LandingKmPhone.html?v=940340db","4 · Landing, Khmer, phone",3630,0,390,6009],["LandingEnDark.html?v=9dada7a8","5 · Dark pass, English, desktop",4140,0,1440,3352],["LandingKmDarkPhone.html?v=b06753ea","6 · Dark pass, Khmer, phone",5700,0,390,6009],["ExplainerStoryboard.html?v=6aac579e","7 · Explainer storyboard, English",6210,0,1440,1088],["ExplainerStoryboardKm.html?v=0a5765d0","8 · Explainer storyboard, Khmer",7770,0,1440,996],["StatesEn.html?v=c3200e54","9 · Login signpost, not found, link copied, English, phone",9330,0,390,1286],["StatesKm.html?v=06a9e818","10 · Login signpost, not found, link copied, Khmer, phone",9840,0,390,1220],["Explainer.html?v=9411993f","11 · Motion explainer, English (plays once; ?t=SECONDS shows any frame)",10350,0,1440,772],["ExplainerKm.html?v=1f380c17","12 · Motion explainer, Khmer (plays once; ?t=SECONDS shows any frame)",11910,0,1440,773]]}],"w":{"back":{"en":"All the drawings","km":"គំនូរទាំងអស់"},"fit":{"en":"Fit","km":"ពេញអេក្រង់"},"zin":{"en":"Zoom in","km":"ពង្រីក"},"zout":{"en":"Zoom out","km":"បង្រួម"},"wall_how":{"en":"Drag to pan, pinch to zoom, tap a screen to open it.","km":"អូសដើម្បីរំកិល ច្បិចដើម្បីពង្រីក ប៉ះអេក្រង់ណាមួយដើម្បីបើកវា។"},"groups":{"en":"The drawings","km":"គំនូរ"}}}</script>
+<script src="kit/wall.js?v=cc7f8b6c"></script>
 </body>
 </html>
